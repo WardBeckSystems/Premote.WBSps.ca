@@ -55,3 +55,11 @@ Target: .NET Framework 4.5.2. Corrections made to the decompiler output so it co
 - `Timer` and `ManagementObjectEnumerator` written with their full type names
 
 Build status: every project compiles. On Windows (Visual Studio or `msbuild`), the whole solution builds. With the .NET SDK on Linux, everything except the final `PreMo` resource step builds; its forms embed images, which only the Windows build tools pack.
+
+<!-- simulations: tools/sim_home.py -->
+## Simulations
+
+Run in the archive's device simulator (https://wardbecksystems.github.io/WBSps.ca/siumulation-index.html). Each plugin is `SIMULATION/<id>.js`, its art `SIMULATION/assets/`, its preview `SIMULATION/<id>.png`.
+
+- [PREmo AES67 mic preamp (RD88)](https://wardbecksystems.github.io/WBSps.ca/siumulation.html?plugin=premo) — `SIMULATION/premo.js`
+<!-- /simulations -->
