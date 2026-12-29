@@ -1,0 +1,8 @@
+{
+ "clippy::cognitive_complexity | 2026/src/sim.rs | apply": [
+  34
+ ],
+ "ruff C901 | 2026/launch.py | main": [
+  14
+ ]
+}
